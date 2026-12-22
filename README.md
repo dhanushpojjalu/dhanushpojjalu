@@ -62,3 +62,5 @@ I am open to junior full-stack, frontend and software engineering opportunities.
 | Employee Attendance API | [![API CI](https://github.com/dhanushpojjalu/Employee-Attendance-Analytics-API/actions/workflows/ci.yml/badge.svg)](https://github.com/dhanushpojjalu/Employee-Attendance-Analytics-API/actions/workflows/ci.yml) |
 
 Prefer reviewing without signing in? The [synthetic Crowd Management preview](https://github.com/dhanushpojjalu/crowd-management-system#credential-free-demonstration) provides a standalone demonstration with fictional data. The other project READMEs include local reviewer walkthroughs.
+
+[Try the live credential-free dashboard preview](https://dhanushpojjalu.github.io/crowd-management-system/) — fictional data only; no account required.
