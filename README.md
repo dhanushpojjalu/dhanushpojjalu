@@ -1,4 +1,4 @@
-# Hi, I'm Dhanush Pojjalu 👋
+# Hi, I'm Dhanush 👋
 
 **Software Engineer | Full-Stack Development | React Native | AI Applications**
 
