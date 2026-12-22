@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Dhanush Pojjalu 👋
 
-<!--
-**dhanushpojjalu/dhanushpojjalu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Full-Stack Development | React Native | AI Applications**
 
-Here are some ideas to get you started:
+I'm an Information Science and Engineering graduate from Mangaluru, India. I enjoy turning ideas into practical software, from responsive interfaces and REST APIs to real-time dashboards and AI-powered applications. My internships in web and mobile development, along with hands-on projects, have helped me develop a curious, problem-solving approach to engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Web & Mobile | JavaScript, React.js, React Native, HTML5, CSS3, Tailwind CSS |
+| Backend | Python, FastAPI, Node.js, Express.js, REST APIs, Java |
+| Databases | MongoDB, PostgreSQL, Supabase, Firebase, MySQL |
+| AI & Retrieval | Hybrid RAG, Ollama, pgvector, embeddings, static code analysis |
+| Engineering | Git, Docker, Postman, Vitest, React Testing Library, Vercel |
+
+## Featured projects
+
+### [AI Functional Assistant](https://github.com/dhanushpojjalu/ai-functional-assistant)
+A full-stack platform that helps developers and analysts understand unfamiliar codebases, business rules, workflows and the impact of proposed changes. It combines hybrid retrieval, source analysis and local language models to provide answers linked to source evidence.
+
+**Stack:** React, FastAPI, Supabase, PostgreSQL, pgvector, Ollama, Docker.
+
+### [Crowd Management System](https://github.com/dhanushpojjalu/crowd-management-system)
+A responsive analytics dashboard for monitoring occupancy, footfall, visitor records and real-time entry/exit alerts. The project includes protected routes, API caching, server-side pagination and automated frontend tests.
+
+**Stack:** React, Tailwind CSS, TanStack Query, Socket.IO, Recharts, Vite, Vitest.
+
+[Live demo](https://crowd-management-system-zeta.vercel.app/) (requires authorized sign-in)
+
+### [Employee Attendance Analytics API](https://github.com/dhanushpojjalu/Employee-Attendance-Analytics-API)
+A backend API for tracking employee attendance, handling overnight shifts and corrections, and generating analytical reports with MongoDB aggregation pipelines. Includes an OpenAPI specification and documented data model.
+
+**Stack:** Python, FastAPI, MongoDB, OpenAPI.
+
+## What I'm exploring
+
+- Building reliable, maintainable full-stack and mobile applications.
+- Improving AI retrieval accuracy and source-grounded responses.
+- Strengthening automated testing, system design and deployment workflows.
+
+I'm open to early-career software engineering opportunities where I can contribute, learn from experienced engineers and grow by building meaningful products.
