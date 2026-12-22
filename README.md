@@ -51,3 +51,14 @@ I am open to junior full-stack, frontend and software engineering opportunities.
 - [AI Functional Assistant – architecture and setup](https://github.com/dhanushpojjalu/ai-functional-assistant#high-level-architecture)
 - [Crowd Management System – live demo and testing](https://github.com/dhanushpojjalu/crowd-management-system#live-demo)
 - [Employee Attendance Analytics API – REST endpoints](https://github.com/dhanushpojjalu/Employee-Attendance-Analytics-API#api-overview)
+
+
+## Engineering quality checks
+
+| Project | Automated validation |
+| --- | --- |
+| AI Functional Assistant | [![Application CI](https://github.com/dhanushpojjalu/ai-functional-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/dhanushpojjalu/ai-functional-assistant/actions/workflows/ci.yml) |
+| Crowd Management System | [![Frontend CI](https://github.com/dhanushpojjalu/crowd-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/dhanushpojjalu/crowd-management-system/actions/workflows/ci.yml) |
+| Employee Attendance API | [![API CI](https://github.com/dhanushpojjalu/Employee-Attendance-Analytics-API/actions/workflows/ci.yml/badge.svg)](https://github.com/dhanushpojjalu/Employee-Attendance-Analytics-API/actions/workflows/ci.yml) |
+
+Prefer reviewing without signing in? The [synthetic Crowd Management preview](https://github.com/dhanushpojjalu/crowd-management-system#credential-free-demonstration) provides a standalone demonstration with fictional data. The other project READMEs include local reviewer walkthroughs.
