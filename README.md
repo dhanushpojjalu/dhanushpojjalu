@@ -40,3 +40,14 @@ A backend API for tracking employee attendance, handling overnight shifts and co
 - Strengthening automated testing, system design and deployment workflows.
 
 I'm open to early-career software engineering opportunities where I can contribute, learn from experienced engineers and grow by building meaningful products.
+
+
+## Connect with me
+
+I am open to junior full-stack, frontend and software engineering opportunities. If you would like to discuss my work, collaborate or connect, reach out through [LinkedIn](https://www.linkedin.com/in/dhanushgo21/).
+
+### Explore my work
+
+- [AI Functional Assistant – architecture and setup](https://github.com/dhanushpojjalu/ai-functional-assistant#high-level-architecture)
+- [Crowd Management System – live demo and testing](https://github.com/dhanushpojjalu/crowd-management-system#live-demo)
+- [Employee Attendance Analytics API – REST endpoints](https://github.com/dhanushpojjalu/Employee-Attendance-Analytics-API#api-overview)
